@@ -1,0 +1,9 @@
+CTF-1
+
+Objective: Retreive the flag , now it's "hidden"
+
+Resources:
+Run=>
+
+`man ls`
+`man cat`

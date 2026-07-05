@@ -1,0 +1,12 @@
+CTF-2
+
+Objective: A program expects a specific file with the contents "supp" to exist before it can continue.
+	   After that run `./checker`
+
+Resources:
+Google "piping" in linux
+
+Run=>
+
+`man touch`
+`man echo`

@@ -1,0 +1,27 @@
+#include <stdio.h>
+#include <string.h>
+
+int main(void) {
+    unsigned char enc_flag[] = {
+	    0x24, 0x2e, 0x23, 0x25, 0x1d, 0x01, 0x16, 0x04, 0x39, 0x26, 0x15, 0x32, 0x2d, 0x18, 0x05, 0x04, 0x24, 0x1b, 0x70, 0x2a, 0x2a, 0x20, 0x15, 0x04, 0x37, 0x01, 0x25, 0x7f, 0x7f, 0x3f
+    };
+
+    FILE *fp = fopen("remove_me.txt", "r");
+
+    if (fp != NULL) {
+        printf("Yea you ain't getting the flag lil guy\n");
+        fclose(fp);
+	return -1;
+    }
+    else{
+	    size_t len = sizeof(enc_flag);
+
+	    for (size_t i = 0; i < len; i++)
+		putchar(enc_flag[i] ^ 0x42);
+
+	    putchar('\n');
+    }
+
+    return 0;
+
+}

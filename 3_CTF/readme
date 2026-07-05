@@ -1,0 +1,15 @@
+CTF-3
+
+Objective: The directory contains an unwanted file.
+
+	    Remove it and then run:
+
+	   `./checker`
+
+
+Resources:
+Run=>
+
+`man rm`
+
+Caution: Be careful. rm permanently deletes files.
